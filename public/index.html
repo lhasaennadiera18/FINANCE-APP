@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DompetKu — Kelola Keuangan Pribadi</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-body">
+
+<nav class="landing-nav">
+  <div class="brand-mini"><span class="crest-sm">D</span> DompetKu</div>
+  <div class="d-flex gap-2">
+    <a href="login.html" class="btn btn-outline-light btn-sm">Masuk</a>
+    <a href="register.html" class="btn btn-teal btn-sm">Daftar</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Kelola Keuangan Pribadimu<br>dengan Lebih Tenang</h1>
+  <p>Catat transaksi, atur budget, pantau tabungan, dan kelola hutang-piutang dalam satu dashboard sederhana.</p>
+  <div class="d-flex gap-3 justify-content-center mt-4 flex-wrap">
+    <a href="register.html" class="btn btn-teal btn-lg">Mulai Gratis</a>
+    <a href="login.html" class="btn btn-outline-light btn-lg">Saya Sudah Punya Akun</a>
+  </div>
+</header>
+
+<section class="features">
+  <div class="feat-card"><div class="feat-ic">💳</div><h5>Transaksi</h5><p>Catat pemasukan & pengeluaran harian dengan kategori.</p></div>
+  <div class="feat-card"><div class="feat-ic">📊</div><h5>Budget</h5><p>Tetapkan batas belanja per kategori tiap bulan.</p></div>
+  <div class="feat-card"><div class="feat-ic">📈</div><h5>Laporan</h5><p>Lihat tren keuangan dan ekspor laporan kapan saja.</p></div>
+  <div class="feat-card"><div class="feat-ic">🏦</div><h5>Tabungan</h5><p>Tentukan target tabungan dan pantau progresnya.</p></div>
+  <div class="feat-card"><div class="feat-ic">🤝</div><h5>Hutang/Piutang</h5><p>Catat siapa berhutang dan status pelunasannya.</p></div>
+</section>
+
+<footer class="landing-footer">© 2026 DompetKu — Dibuat untuk membantu keuanganmu lebih rapi.</footer>
+
+<script src="js/api.js"></script>
+<script>
+  // Sesuai alur: Landing Page -> cek "Sudah Login?" -> Ya: Dashboard, Tidak: tetap di sini
+  if (getToken()) window.location.href = 'app.html';
+</script>
+</body>
+</html>
